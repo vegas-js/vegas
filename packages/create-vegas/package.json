@@ -42,7 +42,7 @@
     "@types/cross-spawn": "^6.0.6",
     "@types/validate-npm-package-name": "^4.0.2",
     "cac": "^7.0.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "validate-npm-package-name": "^7.0.2"
   },
   "engines": {
