@@ -1,14 +1,14 @@
 import type { ChildProcess } from "node:child_process";
 import { EventEmitter } from "node:events";
 
-import spawn from "cross-spawn";
+import { spawn } from "cross-spawn";
 import { describe, expect, test, vi } from "vitest";
 
 import { CreateVegasCommandError } from "./error";
 import { runCommand } from "./run-command";
 
 vi.mock("cross-spawn", () => ({
-  default: vi.fn(),
+  spawn: vi.fn(),
 }));
 
 const spawnMock = vi.mocked(spawn);

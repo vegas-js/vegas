@@ -1,6 +1,6 @@
 import type { SpawnOptions } from "node:child_process";
 
-import spawn from "cross-spawn";
+import { spawn } from "cross-spawn";
 
 import { CreateVegasCommandError } from "./error";
 
@@ -14,7 +14,7 @@ export function runCommand(
   options?: SpawnOptions,
 ): Promise<void> {
   return new Promise((resolve, reject) => {
-    const child = spawn(command, [...args], options);
+    const child = spawn(command, [...args], { ...options });
 
     child.once("error", (error) => {
       reject(new CreateVegasCommandError(`Failed to start command "${command}": ${error.message}`));
