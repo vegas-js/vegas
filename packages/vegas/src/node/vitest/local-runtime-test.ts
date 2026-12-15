@@ -42,7 +42,7 @@ export function createLocalRuntimeTestWithDependencies(
 
   return baseTest.extend<{ vegas: LocalRuntimeHarness }>({
     vegas: async ({ task }, use) => {
-      void task;
+      const _task = task;
       const { project, program } = await loadEnvironment();
 
       await use(
