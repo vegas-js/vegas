@@ -253,7 +253,7 @@ importers:
         version: 1.66.0
       '@types/google-apps-script':
         specifier: ^2.0.13
-        version: 2.0.18
+        version: 2.0.19
       vite:
         specifier: ^8.3.3
         version: 8.4.2(@types/node@22.20.8)
@@ -882,8 +882,8 @@ packages:
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
 
-  '@types/google-apps-script@2.0.18':
-    resolution: {integrity: sha512-6AeHF9z5waNshMMgb+crW+EIRuwEOdSzwZOcjOkqbddH4t1sXRgeoCJcrgdsT564gekrsXDTDIevzDdvkTpi5w==}
+  '@types/google-apps-script@2.0.19':
+    resolution: {integrity: sha512-H6TarjIyNH9toktEQdqfj8fSySOTUS+jcH92fEijHsfKtjkgXauK8KaGbn7NzrV9fjpRDVVtGPpwEFUeIwLdyQ==}
 
   '@types/hast@3.0.5':
     resolution: {integrity: sha512-rp/ezSWaD1m44dPKICGhiskI13nVr7qTloFwDa/IYkhhf5nzwP+zIQcIJh3WIFSBOy/H1PzB40jPjMDksN4F+g==}
@@ -2249,7 +2249,7 @@ snapshots:
 
   '@types/estree@1.0.9': {}
 
-  '@types/google-apps-script@2.0.18': {}
+  '@types/google-apps-script@2.0.19': {}
 
   '@types/hast@3.0.5':
     dependencies:
